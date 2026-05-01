@@ -1,0 +1,68 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px 40px;
+}
+
+table {
+  margin: 50px auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 800px;
+  height: 800px;
+}
+
+table td {
+  width: 60px;
+  height: 60px;
+  border: 8px solid #000;
+  text-align: center;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.red {
+  background-color: red;
+}
+
+.black {
+  background-color: black;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.w1-30 {
+  width: 30px;
+}
+
+.w-30 {
+  width: 10px;
+}
+
+.h-20 {
+  height: 20px;
+}
+
+.rect {
+  width: 220px;
+  height: 220px;
+}
+
+.h-110 {
+  height: 110px;
+}
